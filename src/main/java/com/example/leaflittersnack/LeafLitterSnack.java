@@ -22,7 +22,7 @@ public class LeafLitterSnack implements ModInitializer {
 		// canAlwaysEat = true so you can try to eat it while full (and regret it).
 		DefaultItemComponentEvents.MODIFY.register(context ->
 			context.modify(Items.LEAF_LITTER, builder -> {
-				builder.set(DataComponents.FOOD, new FoodProperties(1, 0.0f, true));
+				builder.set(DataComponents.FOOD, new FoodProperties(8, 12.8f, true)
 				builder.set(DataComponents.CONSUMABLE, Consumables.DEFAULT_FOOD);
 			})
 		);
